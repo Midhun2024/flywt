@@ -23,7 +23,7 @@ class SplashScreen extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 130.0),
                 child: SvgPicture.asset(
-                  "assets/icon/logo.svg",
+                  "assets/icons/logo.svg",
                   width: 150, // adjust size
                 ),
               ),
